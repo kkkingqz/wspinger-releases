@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "latest": {
+    "version": "0.3.116",
+    "url": "https://github.com/kkkingqz/wspinger-releases/releases/tag/v0.3.116",
+    "files": [
+      {
+        "name": "wspinger-0.3.116-linux-x64.AppImage",
+        "sha256": "0ffc247b7d6d8be7013eedc9085ee79db92f5f430265342c2c4ef13b1cb566cd",
+        "size": 13699576
+      },
+      {
+        "name": "wspinger-0.3.116-macos-universal.zip",
+        "sha256": "a77d72c173ba7927dbe707004e7135ebcfd3ce49f91cb742a7dffb53cd69ec78",
+        "size": 25025754
+      },
+      {
+        "name": "wspinger-0.3.116-windows-x64-portable.zip",
+        "sha256": "480412232dab7e44d69b840c413b1c096ec7f6865ea447f760dbb29eb250fa02",
+        "size": 15818848
+      },
+      {
+        "name": "wspinger-0.3.116-windows-x64-setup.exe",
+        "sha256": "ddc38709eb8f12a37e7e757e47d2182c5c53bc3b5e07da404a22b94155c722d8",
+        "size": 13381095
+      }
+    ]
+  }
+}
