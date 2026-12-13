@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "latest": {
-    "version": "0.3.116",
-    "url": "https://github.com/kkkingqz/wspinger-releases/releases/tag/v0.3.116",
+    "version": "0.4.0",
+    "url": "https://github.com/kkkingqz/wspinger-releases/releases/tag/v0.4.0",
     "files": [
       {
-        "name": "wspinger-0.3.116-linux-x64.AppImage",
-        "sha256": "0ffc247b7d6d8be7013eedc9085ee79db92f5f430265342c2c4ef13b1cb566cd",
-        "size": 13699576
+        "name": "wspinger-0.4.0-linux-x64.AppImage",
+        "sha256": "1c6f351844bfe413debe97d47ea748491553b9cc044a193d367d1f9f5b71cfe4",
+        "size": 13769208
       },
       {
-        "name": "wspinger-0.3.116-macos-universal.zip",
-        "sha256": "a77d72c173ba7927dbe707004e7135ebcfd3ce49f91cb742a7dffb53cd69ec78",
-        "size": 25025754
+        "sha256": "586961e2bcf4e085b9a05955bad3fb48c733eb82d85b4e170e1d1f1223599a6b",
+        "name": "wspinger-0.4.0-windows-x64-setup.exe",
+        "size": 13473630
       },
       {
-        "name": "wspinger-0.3.116-windows-x64-portable.zip",
-        "sha256": "480412232dab7e44d69b840c413b1c096ec7f6865ea447f760dbb29eb250fa02",
-        "size": 15818848
+        "sha256": "9382c9e0e5d436a03be6c59079a26f3d18d288b721582d51a57a6f7314ac49b2",
+        "name": "wspinger-0.4.0-windows-x64-portable.zip",
+        "size": 15914735
       },
       {
-        "name": "wspinger-0.3.116-windows-x64-setup.exe",
-        "sha256": "ddc38709eb8f12a37e7e757e47d2182c5c53bc3b5e07da404a22b94155c722d8",
-        "size": 13381095
+        "name": "wspinger-0.4.0-macos-universal.zip",
+        "sha256": "b9a7e25082ae58fb829cfd4a4186b58d539d97f66d9024cc5d1ea3e125fc3695",
+        "size": 25291952
       }
     ]
   }
