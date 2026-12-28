@@ -92,7 +92,7 @@ WSPinger is available for:
 | macOS | Universal build for Intel and Apple Silicon |
 | Linux | AppImage and Flatpak |
 
-Download the latest beta builds from the Releases section of this repository or from the [official download page](https://wspinger.com/download/).
+Download the latest beta builds from the Releases section of this repository.
 
 ## Important: unsigned beta builds
 
