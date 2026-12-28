@@ -8,7 +8,7 @@ Draw your network, add devices, connect them, and see what's online, what's offl
 
 No dedicated monitoring server. No mandatory cloud services. No account required. No licensing limits on the number of monitored devices.
 
-**[Official website](https://wspinger.com/) · [Download WSPinger](https://wspinger.com/download/)**
+**[Official website](https://wspinger.com/) · [Download WSPinger](https://github.com/kkkingqz/wspinger-releases/releases/latest)**
 
 ## Less complexity. More visibility.
 
@@ -114,7 +114,7 @@ WSPinger is proprietary software. The application source code is not included in
 
 Bug reports, feature requests, and suggestions are welcome.
 
-Use the Issues section of this repository or contact us directly at [**support@wspinger.com**](mailto\:support@wspinger.com).
+Use the Issues section of this repository or contact us directly at [**support@wspinger.com**](mailto:support@wspinger.com).
 
 - [Documentation](https://wspinger.com/docs/)
 
